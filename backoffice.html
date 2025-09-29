@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>backoffice</title>
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <main>
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="./index.html">Home</a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+            </div>
+          </div>
+        </nav>
+        <h1 class="display-1 text-center fw-bold">BackOffice</h1>
+        <div class="container mx-auto">
+          <form id="formProduct" class="bg-white shadow rounded-3 p-4">
+            <div class="mb-3">
+              <label for="name" class="form-label fw-medium">Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Esempio Nokia3310...." required />
+            </div>
+            <div class="mb-3">
+              <label for="description" class="form-label fw-medium">Description</label>
+              <textarea id="description" class="form-control" placeholder="IperSuper veloce...." required></textarea>
+            </div>
+            <div class="mb-3">
+              <label for="brand" class="form-label fw-medium">Brand</label>
+              <input type="text" id="brand" class="form-control" placeholder="Samsung..." required />
+            </div>
+            <div class="mb-3">
+              <label for="img" class="form-label fw-medium">ImageUrl</label>
+              <input type="url" id="img" class="form-control" placeholder="https://..." required />
+            </div>
+            <div class="mb-3">
+              <label for="price" class="form-label fw-medium">Price</label>
+              <input type="number" id="price" class="form-control" placeholder="400$..." required />
+            </div>
+            <button type="submit" id="add" class="btn btn-success">add</button>
+            <button type="button" id="reset" class="btn btn-danger">reset</button>
+          </form>
+        </div>
+      </div>
+    </main>
+    <script src="./assets/js/backoffice.js"></script>
+  </body>
+</html>
