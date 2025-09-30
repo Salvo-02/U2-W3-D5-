@@ -55,9 +55,29 @@ form.addEventListener("submit", (event) => {
 
 btnReset.addEventListener("click", () => {
   if (appId) {
-    btnReset;
+    const confirmDelete = confirm("Sei sicuro di voler eliminare questo prodotto?");
+    if (confirmDelete) {
+      fetch(URL, {
+        method: "DELETE",
+        headers: {
+          Authorization: key,
+        },
+      })
+        .then((resp) => {
+          if (resp.ok) {
+            alert("Prodotto eliminato con successo ");
+            window.location.href = "index.html";
+          } else {
+            throw new Error("Il prodotto non è stato eliminato");
+          }
+        })
+        .catch((err) => {
+          console.error(err);
+        });
+    }
+  } else {
+    resetForm();
   }
-  resetForm();
 });
 
 window.addEventListener("DOMContentLoaded", () => {
